@@ -3,6 +3,7 @@ import { Toaster } from "react-hot-toast"
 import Home from "./pages/Home";
 import WorkingOnIt from "./components/Working";
 import ChatBot from "./pages/ChatBot";
+import ImageGenerator from "./pages/ImageGenerator";
 
 
 const App = () => {
@@ -11,6 +12,7 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/ai-chat" element={<ChatBot />} />
+        <Route path="/image-generator" element={<ImageGenerator/>} />
         <Route path="*" element={<WorkingOnIt />} />
       </Routes>
       <Toaster position="bottom-right" />
