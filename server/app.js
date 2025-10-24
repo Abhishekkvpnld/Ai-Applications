@@ -8,6 +8,8 @@ import aiRoute from "./routes/aiRoute.js";
 import OpenAI from "openai";
 import { chatSocket } from "./sockets/chatSocket.js";
 import { imageGeneratorSocket } from "./sockets/imageGeneratorSocket.js";
+import { textToSpeech } from "./sockets/textToSpeechSocket.js";
+import { summarySocket } from "./sockets/summerizeSocket.js";
 
 dotenv.config();
 const app = express();
@@ -38,6 +40,12 @@ io.on("connection", (socket) => {
 
   //Generate Image
   imageGeneratorSocket(io, socket);
+
+  //Text-To-Audio
+  textToSpeech(io, socket);
+
+  //Summerizer
+  summarySocket(io, socket);
 });
 
 // --- Middlewares ---

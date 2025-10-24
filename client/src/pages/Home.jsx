@@ -31,11 +31,11 @@ const services = [
         link: "/image-generator",
     },
     {
-        title: "Speech to Text",
+        title: "Text to Speech",
         description: "Convert speech into text seamlessly with Whisper AI technology.",
         icon: <Mic size={40} />,
         color: "from-green-400 to-teal-500",
-        link: "/speech-to-text",
+        link: "/text-to-speech",
     },
     {
         title: "Text Summarizer",
